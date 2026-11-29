@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./dark_mode.svg">
-  <img alt="Terminal-style profile card for Juan González with an ASCII portrait and professional details" src="./light_mode.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/juan294/juan294/refs/heads/main/dark_mode.svg">
+  <img alt="Terminal-style profile card for Juan González with an ASCII portrait and professional details" src="https://raw.githubusercontent.com/juan294/juan294/refs/heads/main/light_mode.svg">
 </picture>
 
 ---
